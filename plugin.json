@@ -1,0 +1,17 @@
+{
+  "name": "ads-tiktok-spark-video-testing",
+  "displayName": "Thử nghiệm TikTok Spark Ads và ma trận biến thể Hook 3 giây",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ads-tiktok-spark-video-testing",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thử nghiệm TikTok Spark Ads và ma trận biến thể Hook 3 giây - Xây dựng quy trình test video TikTok Ads chuẩn khoa học: sử dụng Spark Ads giữ nguyên | AI Skill Quảng cáo Tăng trưởng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ads-tiktok-spark-video-testing cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ads-tiktok-spark-video-testing"
+  ]
+}
